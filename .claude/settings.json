@@ -1,5 +1,6 @@
 {
   "permissions": {
-    "deny": ["Edit(./raw/**)", "Write(./raw/**)", "Read(./tests/**)"]
+    "deny": ["Edit(./raw/**)", "Write(./raw/**)", "Read(./tests/**)",
+             "Read(./scripts/make_mock.py)", "Read(./docs/plan.md)"]
   }
 }

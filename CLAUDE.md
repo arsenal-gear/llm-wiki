@@ -18,6 +18,7 @@
 - source: 文書の1単位（シートまたは章）。文書名、版、要点、登場するIDの一覧。
 - function / screen / report / table / interface / flow: 1 ID = 1ページ。
   必須の節: 概要 / 項目（表） / 関連（つながる機能・画面・帳票・テーブル・IF） / 出典
+  バッチ（BAT-nnnn）は function として扱い、機能ID（FNC-nnnn）とは別に1ページ作る。
 - term: 用語・コード値。表記ゆれ（例: 氏名カナ / カナ氏名）は aliases にまとめ、
   どの文書がどの表記かを記録する。
 - analysis: 仕様調査の回答のうち残す価値があるもの。
@@ -29,7 +30,7 @@
 | type | ディレクトリ |
 | --- | --- |
 | source | wiki/sources/ |
-| function | wiki/functions/ |
+| function | wiki/functions/（バッチも含む。例: `functions/bat-0101.md`） |
 | screen | wiki/screens/ |
 | report | wiki/reports/ |
 | table | wiki/data/ |
