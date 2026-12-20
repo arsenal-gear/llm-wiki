@@ -1,0 +1,22 @@
+# macOS
+.DS_Store
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Obsidian（端末ごとの画面状態）
+.obsidian/workspace*.json
+.trash/
+
+# Excel / Word / LibreOffice の一時ファイル
+~$*
+.~lock.*#
+
+# Claude Code の個人設定
+.claude/settings.local.json
+
+# 秘密情報
+.env
