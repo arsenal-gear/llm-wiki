@@ -19,7 +19,7 @@
 - function / screen / report / table / interface / flow: 1 ID = 1ページ。
   必須の節: 概要 / 項目（表） / 関連（つながる機能・画面・帳票・テーブル・IF） / 出典
   バッチ（BAT-nnnn）は function として扱い、機能ID（FNC-nnnn）とは別に1ページ作る。
-- term: 用語・コード値。表記ゆれ（例: 氏名カナ / カナ氏名）は aliases にまとめ、
+- term: 用語・コード値。表記ゆれ（例: 届出年月日 / 届出日）は aliases にまとめ、
   どの文書がどの表記かを記録する。
 - analysis: 仕様調査の回答のうち残す価値があるもの。
 - overview: システム全体像と文書体系。ingestごとに見直す。
