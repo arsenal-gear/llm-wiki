@@ -44,7 +44,7 @@
 ```yaml
 title: 日本語名
 type: source | function | screen | report | table | interface | flow | term | analysis | overview
-id: 文書上のID（例: SCR-0101）
+id: 文書上のID（例: SCR-0101）。source は slug（例: dd-001-02）とし、文書番号は本文の文書情報に書く
 aliases: [表記ゆれ]
 sources: [sources/<slug>, ...]
 version: 文書の版（source のみ）
