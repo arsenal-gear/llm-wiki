@@ -20,3 +20,9 @@ __pycache__/
 
 # 秘密情報
 .env
+
+# 標準仕様書（公開リポジトリで再配布しない。入手元は docs/std-juki.md）
+raw/originals/std-juki-*/*
+!raw/originals/std-juki-*/.gitkeep
+raw/md/std-juki-*/
+raw/images/std-juki-*/
