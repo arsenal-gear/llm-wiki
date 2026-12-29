@@ -3,7 +3,7 @@ title: システム全体像と文書体系
 type: overview
 id: overview
 aliases: []
-sources: [sources/dd-001-02, sources/dd-001-01, sources/dd-301-03, sources/dd-301-01, sources/dd-101-03, sources/dd-101-01, sources/dd-201-03, sources/dd-201-01, sources/dd-401-03, sources/dd-401-01, sources/dd-501-02, sources/dd-501-01, sources/bd-001-00, sources/bd-001-01, sources/bd-001-08, sources/bd-001-03, sources/bd-001-06, sources/bd-001-02, sources/bd-001-04, sources/bd-001-05, sources/bd-001-07, sources/dd-401-04, sources/dd-401-02, sources/dd-301-04, sources/dd-301-05, sources/dd-301-06, sources/dd-301-02, sources/dd-101-04, sources/dd-101-02, sources/dd-101-05, sources/dd-201-02, sources/bf-101-00, sources/bf-101-01, sources/bf-101-02, sources/bf-101-03, sources/bf-101-04, sources/bf-101-05, sources/bf-101-06]
+sources: [sources/dd-001-02, sources/dd-001-01, sources/dd-301-03, sources/dd-301-01, sources/dd-101-03, sources/dd-101-01, sources/dd-201-03, sources/dd-201-01, sources/dd-401-03, sources/dd-401-01, sources/dd-501-02, sources/dd-501-01, sources/bd-001-00, sources/bd-001-01, sources/bd-001-08, sources/bd-001-03, sources/bd-001-06, sources/bd-001-02, sources/bd-001-04, sources/bd-001-05, sources/bd-001-07, sources/dd-401-04, sources/dd-401-02, sources/dd-301-04, sources/dd-301-05, sources/dd-301-06, sources/dd-301-02, sources/dd-101-04, sources/dd-101-02, sources/dd-101-05, sources/dd-201-02, sources/bf-101-00, sources/bf-101-01, sources/bf-101-02, sources/bf-101-03, sources/bf-101-04, sources/bf-101-05, sources/bf-101-06, sources/std60-4-1-1, sources/std61-4-1-1, sources/std60-7-1-1-3, sources/std61-7-1-1-3, sources/std60-10-8, sources/std61-10-8, sources/std60-x01, sources/std60-x02, sources/std60-x03, sources/std61-x01, sources/std61-x02, sources/std61-x03]
 updated: 2026-12-29
 ---
 
@@ -65,3 +65,20 @@ updated: 2026-12-29
 - 外部IF仕様書（庁内連携）第1.1版も、同じ日に「基本設計書 第1.1版に合わせて」送信時刻を見直している。[[sources/dd-401-01]]（表紙 行13）
 - システムフロー（転入処理）第1.1版も、同じ日に「基本設計書 第1.1版に合わせて」夜間バッチの起動時刻を見直している。[[sources/dd-501-01]]（表紙 行13）
 - テーブル定義書、帳票設計書（住民票の写し）、業務ワークフロー（転入届）は第1.0版（初版）のままで、基本設計書 第1.1版に合わせた改版の記録がない。[[sources/dd-301-01]]（表紙 行11〜12）、[[sources/dd-201-01]]（表紙 行11〜12）、[[sources/bf-101-01]]（改版履歴）
+
+## 標準仕様書（別の文書体系）
+総務省「住民記録システム標準仕様書」は、上の設計書8文書とは別の文書体系として、要件ページ（節ごと）に分けて載せる。転入の要件と版の違いがある箇所に絞って取り込む。
+
+| 版 | 取り込んだ範囲 |
+| --- | --- |
+| 第6.0版（令和7年1月31日） | 本文 4.1.1 転入（[[sources/std60-4-1-1]]（4.1.1.1〜4.1.1.4））、7.1.1.3 カード管理状況（[[sources/std60-7-1-1-3]]（7.1.1.3））、10.8 CSV形式のデータの取込（[[sources/std60-10-8]]（10.8））。要件一覧の行168〜185、行288、行339〜345、行447〜449（[[sources/std60-x02]]（機能・帳票要件一覧 行168〜185、行288、行339〜345、行447〜449））、項目詳細一覧（[[sources/std60-x03]]（項目詳細一覧 行458〜460））、改定履歴（[[sources/std60-x01]]（改定履歴シート 行137〜183）） |
+| 第6.1版（令和8年3月25日版） | 本文 4.1.1 転入（[[sources/std61-4-1-1]]（4.1.1.1〜4.1.1.4））、7.1.1.3 カード管理状況（[[sources/std61-7-1-1-3]]（7.1.1.3））、10.8 CSV形式のデータの取込（[[sources/std61-10-8]]（10.8））。要件一覧の行168〜185、行288、行339〜345、行447〜449（[[sources/std61-x02]]（機能・帳票要件一覧 行168〜185、行288、行339〜345、行447〜449））、項目詳細一覧（[[sources/std61-x03]]（項目詳細一覧 行458〜460））、改定履歴（[[sources/std61-x01]]（改定履歴シート 行184〜208）） |
+
+- 転入の要件: [[requirements/std-4-1-1-1]] 転入者情報入力、[[requirements/std-4-1-1-2]] 再転入者、[[requirements/std-4-1-1-3]] 特例転入、[[requirements/std-4-1-1-4]] 未届転入。[[sources/std60-4-1-1]]（4.1.1.1〜4.1.1.4）、[[sources/std61-4-1-1]]（4.1.1.1〜4.1.1.4）
+- カード管理の要件: [[requirements/std-7-1-1-3]] カード管理状況。第6.1版で、券面記載の対象に特定在留カードと特定特別永住者証明書が加わった。[[sources/std60-7-1-1-3]]（7.1.1.3 【標準オプション機能】）、[[sources/std61-7-1-1-3]]（7.1.1.3 【標準オプション機能】）
+- CSVの取込の要件: [[requirements/std-10-8]] CSV形式のデータの取込。第6.1版で、旧氏の振り仮名と、特定在留カードなどの情報が加わった。[[sources/std60-10-8]]（10.8 【標準オプション機能】）、[[sources/std61-10-8]]（10.8 【標準オプション機能】）
+- 外国人住民の要件: [[requirements/std-4-5-6]] 出入国在留管理庁通知に基づく修正及び消除（要件一覧だけを取り込み）。第6.1版で適合基準日が入った。[[sources/std60-x02]]（機能・帳票要件一覧 行288）、[[sources/std61-x02]]（機能・帳票要件一覧 行288）
+- 第6.1版の改定日は2つある。令和7年8月29日（原文の値 45898）はカードの一体化に伴う修正など、令和8年3月25日（原文の値 46106）は誤記訂正など。[[sources/std61-x01]]（改定履歴シート 行184、行193）
+- 標準仕様書の中の不一致: 第6.0版の 4.1.1.3 で、一般市区町村の標準オプションがかかる機能が、本文と要件一覧で異なる（[[requirements/std-4-1-1-3]]）。[[sources/std60-4-1-1]]（4.1.1.3）、[[sources/std60-x02]]（機能・帳票要件一覧 行176〜177）
+- 転入の要件の版の違いは 4.1.1.3 の2か所。ただし書きの位置と、「政令」→「令」。[[sources/std60-4-1-1]]（4.1.1.3）、[[sources/std61-4-1-1]]（4.1.1.3）
+- 設計書の機能との対応は、文書に記載がないため、各要件ページに推論として書く。
