@@ -205,7 +205,10 @@ def body_shapes(ws, shapes, links):
 
 
 def only_sheet(src, dst, keep):
-    """keep 以外のシートを非表示にした複製を作る（非表示のシートはPDFに出ない）。"""
+    """keep 以外のシートを非表示にした複製を作る。
+
+    非表示でも印刷範囲などの定義名が残っているとPDFに出るので、keep 以外の定義名も外す。
+    """
     with zipfile.ZipFile(src) as zin, zipfile.ZipFile(dst, "w", zipfile.ZIP_DEFLATED) as zout:
         for item in zin.infolist():
             data = zin.read(item.filename)
@@ -213,14 +216,23 @@ def only_sheet(src, dst, keep):
                 for prefix in ("m", "r"):
                     ET.register_namespace("" if prefix == "m" else prefix, NS[prefix])
                 book = ET.fromstring(data)
+                keep_id = None
                 for i, s in enumerate(book.findall("m:sheets/m:sheet", NS)):
                     if s.get("name") == keep:
+                        keep_id = str(i)
                         s.attrib.pop("state", None)
                         for view in book.findall("m:bookViews/m:workbookView", NS):
                             view.set("activeTab", str(i))
                             view.set("firstSheet", str(i))
                     else:
                         s.set("state", "hidden")
+                names = book.find("m:definedNames", NS)
+                if names is not None:
+                    for d in list(names):
+                        if d.get("localSheetId") not in (None, keep_id):
+                            names.remove(d)
+                    if len(names) == 0:
+                        book.remove(names)
                 data = ET.tostring(book, encoding="UTF-8", xml_declaration=True)
             zout.writestr(item, data)
 
