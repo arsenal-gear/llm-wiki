@@ -3,7 +3,7 @@ title: 氏名カナ
 type: term
 id: shimei-kana
 aliases: [氏名カナ, カナ氏名]
-sources: [sources/dd-301-03, sources/dd-101-03, sources/dd-201-03, sources/dd-401-03, sources/bd-001-08, sources/bd-001-00]
+sources: [sources/dd-301-03, sources/dd-101-03, sources/dd-201-03, sources/dd-401-03, sources/bd-001-08, sources/bd-001-00, sources/bd-001-07]
 updated: 2026-12-29
 ---
 
@@ -12,6 +12,7 @@ updated: 2026-12-29
 ## 概要
 - 基本設計書（BD-001 第1.1版、[[sources/bd-001-00]]（前付））の定義: 氏名の読みを全角カタカナで表したもの。桁の記載はない。[[sources/bd-001-08]]（7.1 用語）
 - 住民の氏名のカナ表記。TBL-0101 のカラム `SHIMEI_KANA` に格納される。[[sources/dd-301-03]]（TBL-0101_住民基本台帳 行11）、[[sources/dd-101-03]]（項目定義 行10）
+- 基本設計書 第1.1版は、氏名と氏名カナを全角で保持し、項目の型と桁はテーブル定義書で定めるとしている。[[sources/bd-001-07]]（6）
 
 ## 表記
 | 表記 | 文書 | 出典 |
@@ -46,6 +47,7 @@ updated: 2026-12-29
 - 外部IF: [[interfaces/if-0101]]
 
 ## 出典
+- [[sources/bd-001-07]]（6）
 - [[sources/bd-001-08]]（7.1 用語）
 - [[sources/dd-401-03]]（IF項目 行7）
 - [[sources/dd-201-03]]（出力項目 行5）
