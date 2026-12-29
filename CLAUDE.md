@@ -19,6 +19,7 @@
 - function / screen / report / table / interface / flow: 1 ID = 1ページ。
   必須の節: 概要 / 項目（表） / 関連（つながる機能・画面・帳票・テーブル・IF） / 出典
   バッチ（BAT-nnnn）は function として扱い、機能ID（FNC-nnnn）とは別に1ページ作る。
+- requirement: 標準仕様書の要件。1つの節 = 1ページ（下の「標準仕様書の扱い」に従う）。
 - term: 用語・コード値。表記ゆれ（例: 届出年月日 / 届出日）は aliases にまとめ、
   どの文書がどの表記かを記録する。
 - analysis: 仕様調査の回答のうち残す価値があるもの。
@@ -36,6 +37,7 @@
 | table | wiki/data/ |
 | interface | wiki/interfaces/ |
 | flow | wiki/flows/ |
+| requirement | wiki/requirements/（例: `requirements/std-4-1-1-3`） |
 | term | wiki/glossary/ |
 | analysis | wiki/analyses/ |
 | overview | wiki/overview.md（1ファイルのみ） |
@@ -43,13 +45,31 @@
 ## frontmatter
 ```yaml
 title: 日本語名
-type: source | function | screen | report | table | interface | flow | term | analysis | overview
+type: source | function | screen | report | table | interface | flow | requirement | term | analysis | overview
 id: 文書上のID（例: SCR-0101）。source は slug（例: dd-001-02）とし、文書番号は本文の文書情報に書く
 aliases: [表記ゆれ]
 sources: [sources/<slug>, ...]
 version: 文書の版（source のみ）
 updated: YYYY-MM-DD
 ```
+
+## 標準仕様書の扱い
+総務省「住民記録システム標準仕様書」（raw/md/std-juki-v6.0/ と raw/md/std-juki-v6.1/）は、
+架空の設計書（raw/md/mock-design/）とは別の文書体系として扱う。
+
+- **要件ページ**: 節ごとに作り、id は `STD-<節番号>`（例: STD-4.1.1.3）、7桁の機能IDは aliases に書く。
+  必須の節: 概要 / 要件（表: 機能ID・要件の要点・実装区分・出典） / 版の違い / 関連 / 出典
+- **source ページ**: 版と取り込み単位ごとに作る。slug は、Wordの節が `std60-4-1-1`、
+  Excelのシートが `std61-x02`（x に続く数字は変換結果のファイル番号）。
+  Excelは、取り込んだ行の範囲を本文に書き、行を追加したら同じページに追記する。
+- **版の違い**: 第6.0版と第6.1版を同じページに載せ、「版の違い」の表に両方の記述、改定日、出典を並べる。
+  版の違いは「不一致」に入れない。同じ版の本文（Word）と要件一覧（Excel）の食い違いは「不一致」に入れる。
+  第6.1版の改定日は令和7年8月29日と令和8年3月25日の2つがあるので、改定履歴で確かめて区別する。
+- **設計書との関係**: FNC-nnnn などとの対応は、文書に書かれていない限り「推論」とする。
+  内容が標準仕様書と違っていても、設計書の誤りとは書かない。
+- **引用**: 公開リポジトリなので長い転記はせず、要点を書く。語の違いを示すときは、必要な語句だけを引用する。
+- **日付**: Excelの改定日・適合基準日の数値は日付に直し、元の値を添える。
+  例: 令和8年4月1日（原文の値 46113）
 
 ## 項目表の書式
 | 項目名 | 型 | 桁 | 必須 | 出典 |
