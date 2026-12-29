@@ -3,7 +3,7 @@ title: 続柄コード
 type: term
 id: zokugara-code
 aliases: [続柄コード, 続柄]
-sources: [sources/bd-001-08, sources/bd-001-00, sources/dd-301-03, sources/dd-101-03, sources/dd-201-03, sources/dd-401-03]
+sources: [sources/bd-001-08, sources/bd-001-00, sources/dd-301-03, sources/dd-101-03, sources/dd-201-03, sources/dd-401-03, sources/dd-101-02, sources/dd-201-02]
 updated: 2026-12-29
 ---
 
@@ -30,6 +30,7 @@ updated: 2026-12-29
 | 続柄コード | テーブル定義書 DD-301 第1.0版（TBL-0101） | [[sources/dd-301-03]]（TBL-0101_住民基本台帳 行14） |
 | 続柄コード | 画面設計書 DD-101 第1.1版（SCR-0101 項目定義） | [[sources/dd-101-03]]（項目定義 行13） |
 | 続柄 | 帳票設計書 DD-201 第1.0版（RPT-0101 出力項目） | [[sources/dd-201-03]]（出力項目 行9） |
+| 続柄 | 帳票設計書 DD-201 第1.0版（RPT-0101 帳票レイアウト） | [[sources/dd-201-02]]（帳票レイアウト AC14:AT15） |
 
 ## 項目
 | 項目名 | 型 | 桁 | 必須 | 出典 |
@@ -39,6 +40,7 @@ updated: 2026-12-29
 | 続柄 | 記載なし | 2 | 記載なし | [[sources/dd-201-03]]（出力項目 行9） |
 
 - RPT-0101 住民票の写しでは、コードを名称に変換して印字する。[[sources/dd-201-03]]（出力項目 行9）
+- SCR-0101 の画面レイアウトの表示例は「01:世帯主」で、基本設計書の値・名称と一致する。[[sources/dd-101-02]]（画面レイアウト L23:S23）、[[sources/bd-001-08]]（7.2 コード値）
 
 ## 関連
 - テーブル: [[data/tbl-0101]]
@@ -50,4 +52,6 @@ updated: 2026-12-29
 - [[sources/dd-301-03]]（TBL-0101_住民基本台帳 行14）
 - [[sources/dd-101-03]]（項目定義 行13）
 - [[sources/dd-201-03]]（出力項目 行9）
+- [[sources/dd-201-02]]（帳票レイアウト AC14:AT15）
 - [[sources/dd-401-03]]（IF項目 行4〜14）
+- [[sources/dd-101-02]]（画面レイアウト L23:S23）
