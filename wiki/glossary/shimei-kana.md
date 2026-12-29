@@ -3,18 +3,20 @@ title: 氏名カナ
 type: term
 id: shimei-kana
 aliases: [氏名カナ, カナ氏名]
-sources: [sources/dd-301-03, sources/dd-101-03, sources/dd-201-03, sources/dd-401-03]
-updated: 2026-12-24
+sources: [sources/dd-301-03, sources/dd-101-03, sources/dd-201-03, sources/dd-401-03, sources/bd-001-08, sources/bd-001-00]
+updated: 2026-12-29
 ---
 
 # 氏名カナ
 
 ## 概要
+- 基本設計書（BD-001 第1.1版、[[sources/bd-001-00]]（前付））の定義: 氏名の読みを全角カタカナで表したもの。桁の記載はない。[[sources/bd-001-08]]（7.1 用語）
 - 住民の氏名のカナ表記。TBL-0101 のカラム `SHIMEI_KANA` に格納される。[[sources/dd-301-03]]（TBL-0101_住民基本台帳 行11）、[[sources/dd-101-03]]（項目定義 行10）
 
 ## 表記
 | 表記 | 文書 | 出典 |
 | --- | --- | --- |
+| 氏名カナ | 基本設計書 BD-001 第1.1版（用語集） | [[sources/bd-001-08]]（7.1 用語） |
 | 氏名カナ | テーブル定義書 DD-301 第1.0版（TBL-0101） | [[sources/dd-301-03]]（TBL-0101_住民基本台帳 行11） |
 | 氏名カナ | 帳票設計書 DD-201 第1.0版（RPT-0101 出力項目） | [[sources/dd-201-03]]（出力項目 行5） |
 | 氏名カナ | 外部IF仕様書 DD-401 第1.1版（IF-0101 IF項目） | [[sources/dd-401-03]]（IF項目 行7） |
@@ -44,6 +46,7 @@ updated: 2026-12-24
 - 外部IF: [[interfaces/if-0101]]
 
 ## 出典
+- [[sources/bd-001-08]]（7.1 用語）
 - [[sources/dd-401-03]]（IF項目 行7）
 - [[sources/dd-201-03]]（出力項目 行5）
 - [[sources/dd-301-03]]（TBL-0101_住民基本台帳 行11）

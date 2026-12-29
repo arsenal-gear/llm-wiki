@@ -238,3 +238,53 @@
 - index
 
 不一致: なし
+
+## [2026-12-29] ingest | raw/md/mock-design/基本設計書/00_前付.md
+対象: 基本設計書（BD-001 第1.1版）の前付。
+
+作成:
+- sources/bd-001-00
+
+更新:
+- overview（文書番号・版・取り込み状況）, index
+
+不一致: なし
+
+## [2026-12-29] ingest | raw/md/mock-design/基本設計書/01_改版履歴.md
+対象: 基本設計書（BD-001 第1.1版）の改版履歴。
+
+作成:
+- sources/bd-001-01
+
+更新:
+- functions/fnc-0105, bat-0101, flows/dd-501（起動時刻の変更 18:00→19:00）
+- screens/scr-0101（届出期限の確認の追加、世帯員の上限 6名→10名）
+- overview, index
+
+不一致: なし（起動時刻 19:00 は機能一覧・システムフローと一致）
+
+メモ:
+- 3.2・3.3・5.1 の本文は未取込。取り込むときに改版履歴の記載と照合する。
+
+## [2026-12-29] ingest | raw/md/mock-design/基本設計書/08_7_用語集.md
+対象: 基本設計書（BD-001 第1.1版）の 7. 用語集。
+
+作成:
+- sources/bd-001-08
+- glossary/ido-jiyu-code, seibetsu-code, zokugara-code, shonin-jotai-code
+- glossary/ido（転入・転居・転出を含む）, katagaki, atena-no
+
+更新:
+- glossary/shimei-kana（用語集の定義と表記）
+- data/tbl-0101, tbl-0102, screens/scr-0101, reports/rpt-0101, interfaces/if-0101（用語・コード値へのリンク）
+- overview, index
+
+不一致: なし
+
+表記ゆれ（aliases に記録）:
+- 性別コード（基本設計書・テーブル定義書・画面設計書・外部IF仕様書）／性別（帳票設計書）
+- 続柄コード（基本設計書・テーブル定義書・画面設計書）／続柄（帳票設計書）
+
+メモ:
+- 承認状態コードの格納先は、取り込み済みの文書に記載がない。
+- 外部IF仕様書の「コード定義」シートは未取込。取り込むときにコード値を照合する。
